@@ -11,3 +11,9 @@ https://qwer1313940.github.io/AlphaESS/AlphaESS-G3-Series-Installation-Guide/
 STORION-LC-TB125 installation guide — Sri Lanka version.
 
 https://qwer1313940.github.io/AlphaESS/AlphaESS-TB125-Installation-Guide-Sri-Lanka/
+
+## AlphaESS-TB125-Installation-Guide-Myanmar
+
+STORION-LC-TB125 installation guide — Myanmar version.
+
+https://qwer1313940.github.io/AlphaESS/AlphaESS-TB125-Installation-Guide-Myanmar/
